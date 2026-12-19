@@ -450,237 +450,261 @@
     const STUDENT_NAME_KEY = "longvan_quiz_student_name";
 
     const DEFAULT_QUIZ_DATA = {
-            "badge": "LUYỆN TẬP • TIN HỌC",
-            "title": "HKI lớp 5 VTS",
-            "subtitle": "Trung Tâm Tin học Long Vân",
-            "durationMinutes": 60,
-            "mcq": [
-                  {
-                        "question": "Máy tính có thể giúp em thực hiện công việc nào sau đây?",
-                        "options": [
-                              "Nấu ăn và dọn dẹp nhà cửa.",
-                              "Học tập, giải trí và tạo sản phẩm số.",
-                              "Trồng cây và chăm sóc vật nuôi.",
-                              "Sửa chữa xe máy và xây dựng."
-                        ],
-                        "answer": 1,
-                        "explanation": "Đáp án đúng là B: Học tập, giải trí và tạo sản phẩm số."
-                  },
-                  {
-                        "question": "Muốn tìm thông tin về một chủ đề trên website, em có thể:",
-                        "options": [
-                              "Tắt máy tính rồi khởi động lại.",
-                              "Chỉ xem hình ảnh mà không đọc chữ.",
-                              "Duyệt theo các chủ đề hoặc dùng công cụ tìm kiếm của website.",
-                              "Xóa toàn bộ lịch sử duyệt web."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Duyệt theo các chủ đề hoặc dùng công cụ tìm kiếm của website."
-                  },
-                  {
-                        "question": "Vì sao cần thu thập, tìm kiếm thông tin khi giải quyết vấn đề?",
-                        "options": [
-                              "Để làm tăng dung lượng ổ cứng máy tính.",
-                              "Vì thông tin phù hợp giúp giải quyết vấn đề tốt hơn.",
-                              "Để trang trí cho trang giấy thêm đẹp.",
-                              "Để thay thế hoàn toàn việc suy nghĩ."
-                        ],
-                        "answer": 1,
-                        "explanation": "Đáp án đúng là B: Vì thông tin phù hợp giúp giải quyết vấn đề tốt hơn."
-                  },
-                  {
-                        "question": "Cách sắp xếp nào giúp tạo cấu trúc cây thư mục hợp lí?",
-                        "options": [
-                              "Lưu tất cả các tệp vào chung một thư mục duy nhất.",
-                              "Đặt tên tất cả các tệp giống hệt nhau.",
-                              "Phân loại tệp theo nội dung, loại tệp hoặc thời gian rồi lưu vào thư mục phù hợp.",
-                              "Xóa bớt các tệp có kích thước lớn."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Phân loại tệp theo nội dung, loại tệp hoặc thời gian rồi lưu vào thư mục phù hợp."
-                  },
-                  {
-                        "question": "Bản quyền nội dung thông tin có ý nghĩa gì?",
-                        "options": [
-                              "Cho phép mọi người tự do sửa đổi nội dung của người khác.",
-                              "Bảo vệ quyền của tác giả đối với nội dung do mình tạo ra.",
-                              "Ngăn không cho ai đọc thông tin trên mạng.",
-                              "Làm giảm giá trị của thông tin số."
-                        ],
-                        "answer": 1,
-                        "explanation": "Đáp án đúng là B: Bảo vệ quyền của tác giả đối với nội dung do mình tạo ra."
-                  },
-                  {
-                        "question": "Muốn làm nổi bật một cụm từ trong văn bản, em có thể sử dụng thao tác nào?",
-                        "options": [
-                              "Nhấn phím Space nhiều lần.",
-                              "Đóng phần mềm soạn thảo văn bản.",
-                              "Định dạng chữ đậm, nghiêng hoặc gạch chân.",
-                              "Chuyển văn bản thành tệp âm thanh."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Định dạng chữ đậm, nghiêng hoặc gạch chân."
-                  },
-                  {
-                        "question": "Đâu là ví dụ về sản phẩm số được tạo ra trên máy tính?",
-                        "options": [
-                              "Viên phấn, bảng đen và quyển vở.",
-                              "Bài trình chiếu, bức ảnh hoặc văn bản.",
-                              "Cái thước kẻ, cục tẩy và hộp bút.",
-                              "Chiếc bàn học và ghế ngồi."
-                        ],
-                        "answer": 1,
-                        "explanation": "Đáp án đúng là B: Bài trình chiếu, bức ảnh hoặc văn bản."
-                  },
-                  {
-                        "question": "Trên một website, nút có hình kính lúp thường dùng để làm gì?",
-                        "options": [
-                              "Phóng to màn hình máy tính.",
-                              "Tìm kiếm thông tin trong website.",
-                              "Tải nhạc về điện thoại.",
-                              "Đóng cửa sổ trình duyệt."
-                        ],
-                        "answer": 1,
-                        "explanation": "Đáp án đúng là B: Tìm kiếm thông tin trong website."
-                  },
-                  {
-                        "question": "Khi chuẩn bị chuyến tham quan, nhóm em cần tìm hiểu dự báo thời tiết vì:",
-                        "options": [
-                              "Để biết giá vé máy bay quốc tế.",
-                              "Để chọn kiểu chữ cho bài văn.",
-                              "Thông tin giúp lựa chọn và chuẩn bị phù hợp với chuyến đi.",
-                              "Để kiểm tra dung lượng pin điện thoại."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Thông tin giúp lựa chọn và chuẩn bị phù hợp với chuyến đi."
-                  },
-                  {
-                        "question": "Công cụ tìm kiếm thư mục và tệp trên máy tính được cung cấp trong:",
-                        "options": [
-                              "Paint.",
-                              "Cửa sổ File Explorer.",
-                              "Calculator.",
-                              "Notepad."
-                        ],
-                        "answer": 1,
-                        "explanation": "Đáp án đúng là B: Cửa sổ File Explorer."
-                  },
-                  {
-                        "question": "Khi muốn sử dụng một đoạn văn bản hoặc hình ảnh của người khác, em nên:",
-                        "options": [
-                              "Tự nhận đó là sản phẩm của mình.",
-                              "Cắt bỏ tên tác giả nếu thấy không cần thiết.",
-                              "Ghi rõ nguồn và tôn trọng điều kiện sử dụng.",
-                              "Sao chép tùy ý mà không cần chú ý gì."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Ghi rõ nguồn và tôn trọng điều kiện sử dụng."
-                  },
-                  {
-                        "question": "Để thay đổi vị trí trình bày của đoạn văn bản, em thường sử dụng nhóm lệnh nào?",
-                        "options": [
-                              "Lệnh chèn bảng biểu.",
-                              "Lệnh căn lề đoạn văn bản.",
-                              "Lệnh kiểm tra chính tả.",
-                              "Lệnh phóng to, thu nhỏ trang."
-                        ],
-                        "answer": 1,
-                        "explanation": "Đáp án đúng là B: Lệnh căn lề đoạn văn bản."
-                  },
-                  {
-                        "question": "Việc sử dụng thành thạo máy tính giúp em:",
-                        "options": [
-                              "Chỉ dùng để chơi trò chơi điện tử.",
-                              "Không cần giao tiếp với bạn bè nữa.",
-                              "Học tập, tìm kiếm và trao đổi thông tin, hợp tác và tạo sản phẩm số.",
-                              "Làm chậm quá trình học tập trên lớp."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Học tập, tìm kiếm và trao đổi thông tin, hợp tác và tạo sản phẩm số."
-                  },
-                  {
-                        "question": "Khi muốn tìm một thông tin cụ thể trên website, em nên:",
-                        "options": [
-                              "Nhập từ khoá vào ô tìm kiếm của website rồi chọn Tìm kiếm.",
-                              "Nhấn tổ hợp phím Ctrl + Alt + Del.",
-                              "Mở thư mục Recycle Bin.",
-                              "Rút dây nguồn của màn hình."
-                        ],
-                        "answer": 0,
-                        "explanation": "Đáp án đúng là A: Nhập từ khoá vào ô tìm kiếm của website rồi chọn Tìm kiếm."
-                  },
-                  {
-                        "question": "Khi làm việc nhóm để giải quyết vấn đề, cách làm phù hợp là:",
-                        "options": [
-                              "Giao hết việc cho một bạn làm, các bạn khác không tham gia.",
-                              "Mỗi người làm một ý riêng không trao đổi với nhau.",
-                              "Thảo luận, phân công theo khả năng và cùng chịu trách nhiệm.",
-                              "Tranh cãi và bỏ mặc nhiệm vụ chung."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Thảo luận, phân công theo khả năng và cùng chịu trách nhiệm."
-                  },
-                  {
-                        "question": "Lợi ích của việc sắp xếp tệp và thư mục theo cấu trúc cây hợp lí là:",
-                        "options": [
-                              "Làm máy tính bị đầy bộ nhớ nhanh hơn.",
-                              "Khiến việc mở tệp trở nên khó khăn hơn.",
-                              "Giúp tìm kiếm dễ dàng và tiết kiệm thời gian.",
-                              "Tự động xóa các tệp cũ."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Giúp tìm kiếm dễ dàng và tiết kiệm thời gian."
-                  },
-                  {
-                        "question": "Hành động nào thể hiện tôn trọng bản quyền nội dung thông tin?",
-                        "options": [
-                              "Chụp màn hình bài làm của bạn và nộp thành của mình.",
-                              "Ghi tên tác giả hoặc nguồn khi sử dụng nội dung phù hợp.",
-                              "Xóa dòng ghi nguồn ở cuối bài viết của người khác.",
-                              "Đăng tải lại tác phẩm của người khác như của riêng mình."
-                        ],
-                        "answer": 1,
-                        "explanation": "Đáp án đúng là B: Ghi tên tác giả hoặc nguồn khi sử dụng nội dung phù hợp."
-                  },
-                  {
-                        "question": "Khi chèn hình ảnh vào văn bản, em cần chú ý điều gì?",
-                        "options": [
-                              "Chèn thật nhiều hình ảnh không liên quan đến nội dung.",
-                              "Kéo giãn hình ảnh méo mó không theo tỉ lệ.",
-                              "Chọn hình ảnh phù hợp và bố trí cân đối với văn bản.",
-                              "Che khuất toàn bộ chữ viết bằng hình ảnh."
-                        ],
-                        "answer": 2,
-                        "explanation": "Đáp án đúng là C: Chọn hình ảnh phù hợp và bố trí cân đối với văn bản."
-                  }
-            ],
-            "essay": [
-                  {
-                        "question": "Em hãy nêu các bước cơ bản để tìm kiếm thông tin trên một website bằng công cụ tìm kiếm của website.",
-                        "sampleAnswer": "1. Truy cập vào website cần tìm kiếm thông tin.\n2. Nháy chuột vào ô nút Tìm kiếm (hình kính lúp) trên website.\n3. Nhập từ khóa cần tìm kiếm. Nhấn phím Enter hoặc nháy chuột vào “Tìm kiếm”.\n4. Xem và lựa chọn thông tin phù hợp trong kết quả tìm kiếm."
-                  },
-                  {
-                        "question": "Vì sao khi giải quyết một vấn đề, em cần thu thập và lựa chọn thông tin phù hợp?",
-                        "sampleAnswer": "Khi giải quyết một vấn đề, em cần thu thập và lựa chọn thông tin phù hợp để có đầy đủ thông tin, giúp em giải quyết vấn đề tốt hơn."
-                  },
-                  {
-                        "question": "Em hãy nêu cách phối hợp, phân công công việc khi làm việc nhóm để giải quyết một vấn đề.",
-                        "sampleAnswer": "1. Cùng nhau thảo luận, xác định vấn đề cần giải quyết.\n2. Phân công nhiệm vụ dựa vào điểm mạnh của mỗi người.\n3. Khi được phân công, các thành viên cần có ý thức, tinh thần trách nhiệm; hợp tác và giúp đỡ lẫn nhau."
-                  },
-                  {
-                        "question": "Khi chèn hình ảnh minh họa từ trên mạng vào văn bản của mình, em cần lưu ý điều gì về bố cục và bản quyền?",
-                        "sampleAnswer": "- Về bố cục: Điều chỉnh kích thước và vị trí của hình ảnh cân đối, hài hòa với phần chữ.\n- Về bản quyền: Ghi rõ nguồn của hình ảnh ở dưới ảnh hoặc cuối văn bản để tôn trọng quyền tác giả."
-                  },
-                  {
-                        "question": "Em hãy nêu các thao tác định dạng kí tự văn bản.",
-                        "sampleAnswer": "Các thao tác định dạng kí tự gồm:\n- Thay đổi phông chữ và cỡ chữ.\n- Thay đổi kiểu chữ: in đậm, in nghiêng, gạch chân.\n- Thay đổi màu chữ."
-                  },
-                  {
-                        "question": "Em hãy nêu các bước để thay đổi phông chữ, cỡ chữ và màu chữ cho một đoạn văn bản trong phần mềm soạn thảo văn bản Word.",
-                        "sampleAnswer": "Bước 1: Chọn đoạn văn bản cần thay đổi phông chữ, cỡ chữ và màu chữ.\nBước 2: Trong dải lệnh Home, thực hiện các thao tác tại nhóm lệnh Font:\n- Nháy chuột vào mũi tên bên cạnh ô Font để chọn phông chữ.\n- Nháy chuột vào mũi tên bên cạnh ô Font Size để chọn cỡ chữ.\n- Nháy chuột vào mũi tên bên cạnh nút lệnh Font Color (chữ A có gạch chân màu) để chọn màu chữ."
-                  }
-            ]
-      };
+      "badge": "LUYỆN TẬP • TIN HỌC",
+      "title": "HKI lớp 5 VTS",
+      "subtitle": "Trung Tâm Tin học Long Vân",
+      "durationMinutes": 60,
+      "mcq": [
+            {
+                  "question": "Máy tính có thể giúp em thực hiện công việc nào sau đây?",
+                  "options": [
+                        "Nấu ăn và dọn dẹp nhà cửa.",
+                        "Học tập, giải trí và tạo sản phẩm số.",
+                        "Trồng cây và chăm sóc vật nuôi.",
+                        "Sửa chữa xe máy và xây dựng."
+                  ],
+                  "answer": 1,
+                  "explanation": "Đáp án đúng là B: Học tập, giải trí và tạo sản phẩm số."
+            },
+            {
+                  "question": "Muốn tìm thông tin về một chủ đề trên website, em có thể:",
+                  "options": [
+                        "Tắt máy tính rồi khởi động lại.",
+                        "Chỉ xem hình ảnh mà không đọc chữ.",
+                        "Duyệt theo các chủ đề hoặc dùng công cụ tìm kiếm của website.",
+                        "Xóa toàn bộ lịch sử duyệt web."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Duyệt theo các chủ đề hoặc dùng công cụ tìm kiếm của website."
+            },
+            {
+                  "question": "Vì sao cần thu thập, tìm kiếm thông tin khi giải quyết vấn đề?",
+                  "options": [
+                        "Để làm tăng dung lượng ổ cứng máy tính.",
+                        "Vì thông tin phù hợp giúp giải quyết vấn đề tốt hơn.",
+                        "Để trang trí cho trang giấy thêm đẹp.",
+                        "Để thay thế hoàn toàn việc suy nghĩ."
+                  ],
+                  "answer": 1,
+                  "explanation": "Đáp án đúng là B: Vì thông tin phù hợp giúp giải quyết vấn đề tốt hơn."
+            },
+            {
+                  "question": "Cách sắp xếp nào giúp tạo cấu trúc cây thư mục hợp lí?",
+                  "options": [
+                        "Lưu tất cả các tệp vào chung một thư mục duy nhất.",
+                        "Đặt tên tất cả các tệp giống hệt nhau.",
+                        "Phân loại tệp theo nội dung, loại tệp hoặc thời gian rồi lưu vào thư mục phù hợp.",
+                        "Xóa bớt các tệp có kích thước lớn."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Phân loại tệp theo nội dung, loại tệp hoặc thời gian rồi lưu vào thư mục phù hợp."
+            },
+            {
+                  "question": "Bản quyền nội dung thông tin có ý nghĩa gì?",
+                  "options": [
+                        "Cho phép mọi người tự do sửa đổi nội dung của người khác.",
+                        "Bảo vệ quyền của tác giả đối với nội dung do mình tạo ra.",
+                        "Ngăn không cho ai đọc thông tin trên mạng.",
+                        "Làm giảm giá trị của thông tin số."
+                  ],
+                  "answer": 1,
+                  "explanation": "Đáp án đúng là B: Bảo vệ quyền của tác giả đối với nội dung do mình tạo ra."
+            },
+            {
+                  "question": "Muốn làm nổi bật một cụm từ trong văn bản, em có thể sử dụng thao tác nào?",
+                  "options": [
+                        "Nhấn phím Space nhiều lần.",
+                        "Đóng phần mềm soạn thảo văn bản.",
+                        "Định dạng chữ đậm, nghiêng hoặc gạch chân.",
+                        "Chuyển văn bản thành tệp âm thanh."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Định dạng chữ đậm, nghiêng hoặc gạch chân."
+            },
+            {
+                  "question": "Đâu là ví dụ về sản phẩm số được tạo ra trên máy tính?",
+                  "options": [
+                        "Viên phấn, bảng đen và quyển vở.",
+                        "Bài trình chiếu, bức ảnh hoặc văn bản.",
+                        "Cái thước kẻ, cục tẩy và hộp bút.",
+                        "Chiếc bàn học và ghế ngồi."
+                  ],
+                  "answer": 1,
+                  "explanation": "Đáp án đúng là B: Bài trình chiếu, bức ảnh hoặc văn bản."
+            },
+            {
+                  "question": "Trên một website, nút có hình kính lúp thường dùng để làm gì?",
+                  "options": [
+                        "Phóng to màn hình máy tính.",
+                        "Tìm kiếm thông tin trong website.",
+                        "Tải nhạc về điện thoại.",
+                        "Đóng cửa sổ trình duyệt."
+                  ],
+                  "answer": 1,
+                  "explanation": "Đáp án đúng là B: Tìm kiếm thông tin trong website."
+            },
+            {
+                  "question": "Khi chuẩn bị chuyến tham quan, nhóm em cần tìm hiểu dự báo thời tiết vì:",
+                  "options": [
+                        "Để biết giá vé máy bay quốc tế.",
+                        "Để chọn kiểu chữ cho bài văn.",
+                        "Thông tin giúp lựa chọn và chuẩn bị phù hợp với chuyến đi.",
+                        "Để kiểm tra dung lượng pin điện thoại."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Thông tin giúp lựa chọn và chuẩn bị phù hợp với chuyến đi."
+            },
+            {
+                  "question": "Công cụ tìm kiếm thư mục và tệp trên máy tính được cung cấp trong:",
+                  "options": [
+                        "Paint.",
+                        "Cửa sổ File Explorer.",
+                        "Calculator.",
+                        "Notepad."
+                  ],
+                  "answer": 1,
+                  "explanation": "Đáp án đúng là B: Cửa sổ File Explorer."
+            },
+            {
+                  "question": "Khi muốn sử dụng một đoạn văn bản hoặc hình ảnh của người khác, em nên:",
+                  "options": [
+                        "Tự nhận đó là sản phẩm của mình.",
+                        "Cắt bỏ tên tác giả nếu thấy không cần thiết.",
+                        "Ghi rõ nguồn và tôn trọng điều kiện sử dụng.",
+                        "Sao chép tùy ý mà không cần chú ý gì."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Ghi rõ nguồn và tôn trọng điều kiện sử dụng."
+            },
+            {
+                  "question": "Để thay đổi vị trí trình bày của đoạn văn bản, em thường sử dụng nhóm lệnh nào?",
+                  "options": [
+                        "Lệnh chèn bảng biểu.",
+                        "Lệnh căn lề đoạn văn bản.",
+                        "Lệnh kiểm tra chính tả.",
+                        "Lệnh phóng to, thu nhỏ trang."
+                  ],
+                  "answer": 1,
+                  "explanation": "Đáp án đúng là B: Lệnh căn lề đoạn văn bản."
+            },
+            {
+                  "question": "Việc sử dụng thành thạo máy tính giúp em:",
+                  "options": [
+                        "Chỉ dùng để chơi trò chơi điện tử.",
+                        "Không cần giao tiếp với bạn bè nữa.",
+                        "Học tập, tìm kiếm và trao đổi thông tin, hợp tác và tạo sản phẩm số.",
+                        "Làm chậm quá trình học tập trên lớp."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Học tập, tìm kiếm và trao đổi thông tin, hợp tác và tạo sản phẩm số."
+            },
+            {
+                  "question": "Khi muốn tìm một thông tin cụ thể trên website, em nên:",
+                  "options": [
+                        "Nhập từ khoá vào ô tìm kiếm của website rồi chọn Tìm kiếm.",
+                        "Nhấn tổ hợp phím Ctrl + Alt + Del.",
+                        "Mở thư mục Recycle Bin.",
+                        "Rút dây nguồn của màn hình."
+                  ],
+                  "answer": 0,
+                  "explanation": "Đáp án đúng là A: Nhập từ khoá vào ô tìm kiếm của website rồi chọn Tìm kiếm."
+            },
+            {
+                  "question": "Khi làm việc nhóm để giải quyết vấn đề, cách làm phù hợp là:",
+                  "options": [
+                        "Giao hết việc cho một bạn làm, các bạn khác không tham gia.",
+                        "Mỗi người làm một ý riêng không trao đổi với nhau.",
+                        "Thảo luận, phân công theo khả năng và cùng chịu trách nhiệm.",
+                        "Tranh cãi và bỏ mặc nhiệm vụ chung."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Thảo luận, phân công theo khả năng và cùng chịu trách nhiệm."
+            },
+            {
+                  "question": "Lợi ích của việc sắp xếp tệp và thư mục theo cấu trúc cây hợp lí là:",
+                  "options": [
+                        "Làm máy tính bị đầy bộ nhớ nhanh hơn.",
+                        "Khiến việc mở tệp trở nên khó khăn hơn.",
+                        "Giúp tìm kiếm dễ dàng và tiết kiệm thời gian.",
+                        "Tự động xóa các tệp cũ."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Giúp tìm kiếm dễ dàng và tiết kiệm thời gian."
+            },
+            {
+                  "question": "Hành động nào thể hiện tôn trọng bản quyền nội dung thông tin?",
+                  "options": [
+                        "Chụp màn hình bài làm của bạn và nộp thành của mình.",
+                        "Ghi tên tác giả hoặc nguồn khi sử dụng nội dung phù hợp.",
+                        "Xóa dòng ghi nguồn ở cuối bài viết của người khác.",
+                        "Đăng tải lại tác phẩm của người khác như của riêng mình."
+                  ],
+                  "answer": 1,
+                  "explanation": "Đáp án đúng là B: Ghi tên tác giả hoặc nguồn khi sử dụng nội dung phù hợp."
+            },
+            {
+                  "question": "Khi chèn hình ảnh vào văn bản, em cần chú ý điều gì?",
+                  "options": [
+                        "Chèn thật nhiều hình ảnh không liên quan đến nội dung.",
+                        "Kéo giãn hình ảnh méo mó không theo tỉ lệ.",
+                        "Chọn hình ảnh phù hợp và bố trí cân đối với văn bản.",
+                        "Che khuất toàn bộ chữ viết bằng hình ảnh."
+                  ],
+                  "answer": 2,
+                  "explanation": "Đáp án đúng là C: Chọn hình ảnh phù hợp và bố trí cân đối với văn bản."
+            }
+      ],
+      "essay": [
+            {
+                  "question": "Đúng/Sai (Câu 1) – Ghi Đ (đúng) hoặc S (sai) vào cuối mỗi ý sau:\na) Khi sử dụng nội dung của người khác, em cần tôn trọng bản quyền và ghi nguồn phù hợp.\nb) Em có thể tự ý sao chép, sử dụng mọi hình ảnh trên Internet mà không cần quan tâm đến bản quyền.\nc) Không nên nhận sản phẩm số của người khác là sản phẩm do mình tạo ra.\nd) Nội dung tìm thấy trên Internet luôn đúng và đáng tin cậy.",
+                  "sampleAnswer": "a) Đ — Khi sử dụng nội dung của người khác, cần tôn trọng bản quyền và ghi nguồn phù hợp.\nb) S — Không thể tự ý sao chép, sử dụng mọi hình ảnh trên Internet mà bỏ qua bản quyền.\nc) Đ — Không nên nhận sản phẩm số của người khác là của mình.\nd) S — Thông tin trên Internet không phải lúc nào cũng đúng và đáng tin cậy."
+            },
+            {
+                  "question": "Đúng/Sai (Câu 2) – Ghi Đ (đúng) hoặc S (sai) vào cuối mỗi ý sau:\na) Tôn trọng bản quyền là tôn trọng quyền của tác giả đối với nội dung thông tin.\nb) Khi sử dụng sản phẩm của người khác, em nên xoá thông tin về tác giả.\nc) Không nên tự ý nhận nội dung do người khác tạo ra là của mình.\nd) Mọi thông tin trên website đều chắc chắn chính xác.",
+                  "sampleAnswer": "a) Đ — Tôn trọng bản quyền là tôn trọng quyền của tác giả đối với nội dung thông tin.\nb) S — Không được xoá thông tin về tác giả; cần giữ và ghi nguồn rõ ràng.\nc) Đ — Không tự ý nhận nội dung của người khác là của mình.\nd) S — Không phải mọi thông tin trên website đều chắc chắn chính xác."
+            },
+            {
+                  "question": "Đúng/Sai (Câu 3) – Ghi Đ (đúng) hoặc S (sai) vào cuối mỗi ý sau:\na) Có thể sử dụng nội dung của người khác mà không cần quan tâm đến bản quyền.\nb) Cần tôn trọng quyền của tác giả khi sử dụng nội dung thông tin.\nc) Khi sử dụng thông tin, hình ảnh của người khác, cần chú ý ghi nguồn phù hợp.\nd) Em được phép nhận bài làm của bạn là sản phẩm do mình tạo ra.",
+                  "sampleAnswer": "a) S — Phải tôn trọng bản quyền khi sử dụng nội dung của người khác.\nb) Đ — Cần tôn trọng quyền của tác giả khi sử dụng nội dung thông tin.\nc) Đ — Cần chú ý ghi nguồn phù hợp khi dùng thông tin, hình ảnh của người khác.\nd) S — Không được nhận bài làm của bạn là sản phẩm do mình tạo ra."
+            },
+            {
+                  "question": "Điền khuyết (Câu 1) – Chọn các từ/cụm từ thích hợp để điền vào chỗ trống:\nViệc định dạng kí tự như thay đổi (1) ......, cỡ chữ, (2) ...... và màu sắc giúp các tiêu đề trong văn bản trở nên (3) ......, từ đó giúp người xem (4) ...... và dễ ghi nhớ nội dung hơn.",
+                  "sampleAnswer": "(1) phông chữ\n(2) kiểu chữ\n(3) nổi bật\n(4) dễ đọc"
+            },
+            {
+                  "question": "Điền khuyết (Câu 2) – Chọn các từ/cụm từ thích hợp để điền vào chỗ trống:\nĐể tôn trọng (1) ......, khi sử dụng hình ảnh hay bài viết của người khác, em cần được tác giả (2) ...... và phải (3) ...... Tuyệt đối không tự ý (4) ...... khi chưa có sự đồng ý.",
+                  "sampleAnswer": "(1) bản quyền nội dung thông tin\n(2) cho phép / đồng ý (lưu ý: trong file gốc đang ghi nhầm là \"sao chép\")\n(3) ghi rõ nguồn thông tin\n(4) sao chép tệp của bạn"
+            },
+            {
+                  "question": "Điền khuyết (Câu 3) – Chọn các từ/cụm từ thích hợp để điền vào chỗ trống:\nĐể tạo cấu trúc cây thư mục hợp lí trên máy tính, em cần đặt tên thư mục theo một cách (1) ......, gợi nhớ nội dung và biết cách (2) ...... theo các tiêu chí như loại tệp, (3) ...... hoặc người sở hữu. Điều này giúp việc (4) ...... sau này trở nên nhanh chóng hơn.",
+                  "sampleAnswer": "(1) thống nhất\n(2) phân loại tệp\n(3) thời gian, nội dung\n(4) tìm kiếm thông tin"
+            },
+            {
+                  "question": "Em hãy nêu các bước cơ bản để tìm kiếm thông tin trên một website bằng công cụ tìm kiếm của website.",
+                  "sampleAnswer": "1. Truy cập vào website cần tìm kiếm thông tin.\n2. Nháy chuột vào ô nút Tìm kiếm (hình kính lúp) trên website.\n3. Nhập từ khóa cần tìm kiếm. Nhấn phím Enter hoặc nháy chuột vào “Tìm kiếm”.\n4. Xem và lựa chọn thông tin phù hợp trong kết quả tìm kiếm."
+            },
+            {
+                  "question": "Vì sao khi giải quyết một vấn đề, em cần thu thập và lựa chọn thông tin phù hợp?",
+                  "sampleAnswer": "Khi giải quyết một vấn đề, em cần thu thập và lựa chọn thông tin phù hợp để có đầy đủ thông tin, giúp em giải quyết vấn đề tốt hơn."
+            },
+            {
+                  "question": "Em hãy nêu cách phối hợp, phân công công việc khi làm việc nhóm để giải quyết một vấn đề.",
+                  "sampleAnswer": "1. Cùng nhau thảo luận, xác định vấn đề cần giải quyết.\n2. Phân công nhiệm vụ dựa vào điểm mạnh của mỗi người.\n3. Khi được phân công, các thành viên cần có ý thức, tinh thần trách nhiệm; hợp tác và giúp đỡ lẫn nhau."
+            },
+            {
+                  "question": "Khi chèn hình ảnh minh họa từ trên mạng vào văn bản của mình, em cần lưu ý điều gì về bố cục và bản quyền?",
+                  "sampleAnswer": "- Về bố cục: Điều chỉnh kích thước và vị trí của hình ảnh cân đối, hài hòa với phần chữ.\n- Về bản quyền: Ghi rõ nguồn của hình ảnh ở dưới ảnh hoặc cuối văn bản để tôn trọng quyền tác giả."
+            },
+            {
+                  "question": "Em hãy nêu các thao tác định dạng kí tự văn bản.",
+                  "sampleAnswer": "Các thao tác định dạng kí tự gồm:\n- Thay đổi phông chữ và cỡ chữ.\n- Thay đổi kiểu chữ: in đậm, in nghiêng, gạch chân.\n- Thay đổi màu chữ."
+            },
+            {
+                  "question": "Em hãy nêu các bước để thay đổi phông chữ, cỡ chữ và màu chữ cho một đoạn văn bản trong phần mềm soạn thảo văn bản Word.",
+                  "sampleAnswer": "Bước 1: Chọn đoạn văn bản cần thay đổi phông chữ, cỡ chữ và màu chữ.\nBước 2: Trong dải lệnh Home, thực hiện các thao tác tại nhóm lệnh Font:\n- Nháy chuột vào mũi tên bên cạnh ô Font để chọn phông chữ.\n- Nháy chuột vào mũi tên bên cạnh ô Font Size để chọn cỡ chữ.\n- Nháy chuột vào mũi tên bên cạnh nút lệnh Font Color (chữ A có gạch chân màu) để chọn màu chữ."
+            }
+      ]
+};
 
     function loadInitialData() {
       try {
